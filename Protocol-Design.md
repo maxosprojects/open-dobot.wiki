@@ -35,5 +35,5 @@ In the DobotDriver (and SDK, consequently) every read from the serial interface 
 
 | Command     | Expected return    | Return when command confirmed | Return when command was lost, corrupted or timed out |
 |-------------|--------------------|-------------------------------|------------------------------------------------------|
-| SetCounters | No return expected |                               |                                                      |
+| SetCounters | No return needed   | True                          | False                                                |
 | GetCounters | Base,Rear,Front    | Tuple(1, Base, Rear, Front)   | Tuple(0, 0, 0, 0)                                         |
